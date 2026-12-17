@@ -1,0 +1,12 @@
+build/
+install/
+log/
+run/
+terrain/
+__pycache__/
+eeprom.bin
+mav.*
+src/flight_test.log
+logs/*
+!logs/flight_test_20261216_230814.log
+!logs/fly_to_point_20261217_013251.log

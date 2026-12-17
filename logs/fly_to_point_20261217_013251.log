@@ -1,0 +1,36 @@
+[INFO] [1797471178.707847112] [flight_test]: Flight test node started
+[INFO] [1797471178.823345714] [flight_test]: Waiting for ArduPilot and ROS services...
+[INFO] [1797471179.241984319] [flight_test]: ArduPilot and all services are available
+[INFO] [1797471179.450993821] [flight_test]: Running pre-arm check
+[INFO] [1797471179.516170222] [flight_test]: Pre-arm check passed: Vehicle is Armable
+[INFO] [1797471179.602019723] [flight_test]: Requesting flight mode 4
+[INFO] [1797471179.709978324] [flight_test]: GUIDED mode enabled
+[INFO] [1797471179.853142926] [flight_test]: Requesting motor arming
+[INFO] [1797471179.920178427] [flight_test]: Motors armed
+[INFO] [1797471180.062513629] [flight_test]: Requesting takeoff to 2.0 m
+[INFO] [1797471180.127420129] [flight_test]: Takeoff command accepted
+[INFO] [1797471180.190795230] [flight_test]: Hovering for 30.0 seconds
+[INFO] [1797471180.279214031] [flight_test]: Start x0=0.000, y0=0.000
+[INFO] [1797471180.323135932] [flight_test]: Goal x=6.400, y=-0.100
+[INFO] [1797471196.001249772] [flight_test]: Altitude reached, holding position
+[INFO] [1797471201.199443564] [flight_test]: Flying to the goal
+[INFO] [1797471201.401751866] [flight_test]: 6.40 m to goal, speed 0.10 m/s
+[INFO] [1797471202.402811272] [flight_test]: 6.38 m to goal, speed 0.60 m/s
+[INFO] [1797471203.600930680] [flight_test]: 6.10 m to goal, speed 1.00 m/s
+[INFO] [1797471204.601567487] [flight_test]: 5.60 m to goal, speed 1.00 m/s
+[INFO] [1797471205.800280495] [flight_test]: 4.94 m to goal, speed 1.00 m/s
+[INFO] [1797471206.801956801] [flight_test]: 4.40 m to goal, speed 1.00 m/s
+[INFO] [1797471207.804333808] [flight_test]: 3.90 m to goal, speed 1.00 m/s
+[INFO] [1797471208.807348913] [flight_test]: 3.42 m to goal, speed 1.00 m/s
+[INFO] [1797471210.008205914] [flight_test]: 2.77 m to goal, speed 1.00 m/s
+[INFO] [1797471211.016708614] [flight_test]: 2.19 m to goal, speed 1.00 m/s
+[INFO] [1797471212.198641514] [flight_test]: 1.52 m to goal, speed 1.00 m/s
+[INFO] [1797471213.204923014] [flight_test]: 0.95 m to goal, speed 0.98 m/s
+[INFO] [1797471214.404097415] [flight_test]: 0.31 m to goal, speed 0.56 m/s
+[INFO] [1797471215.596582915] [flight_test]: 0.13 m to goal, speed 0.28 m/s
+[INFO] [1797471216.189665415] [flight_test]: Final x=6.605, y=-0.104, error e=0.205 m
+[INFO] [1797471216.395970215] [flight_test]: Requesting flight mode 9
+[INFO] [1797471216.508002515] [flight_test]: LAND mode enabled
+[INFO] [1797471232.097089519] [flight_test]: Landing completed
+[INFO] [1797471232.196034019] [flight_test]: Final Gazebo altitude: 0.19 m
+[INFO] [1797471232.261544319] [flight_test]: Flight test completed successfully

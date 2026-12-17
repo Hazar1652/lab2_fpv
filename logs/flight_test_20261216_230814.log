@@ -1,0 +1,18 @@
+[INFO] [1797462499.938536293] [flight_test]: Flight test node started
+[INFO] [1797462499.987199979] [flight_test]: Waiting for ArduPilot and ROS services...
+[INFO] [1797462500.242539105] [flight_test]: ArduPilot and all services are available
+[INFO] [1797462500.440751148] [flight_test]: Running pre-arm check
+[INFO] [1797462500.502327930] [flight_test]: Pre-arm check passed: Vehicle is Armable
+[INFO] [1797462500.604134101] [flight_test]: Requesting flight mode 4
+[INFO] [1797462500.701357973] [flight_test]: GUIDED mode enabled
+[INFO] [1797462500.844973031] [flight_test]: Requesting motor arming
+[INFO] [1797462500.908277613] [flight_test]: Motors armed
+[INFO] [1797462501.049997072] [flight_test]: Requesting takeoff to 2.0 m
+[INFO] [1797462501.141836945] [flight_test]: Takeoff command accepted
+[INFO] [1797462501.200670728] [flight_test]: Hovering for 30.0 seconds
+[INFO] [1797462531.451464501] [flight_test]: Hover completed, starting landing
+[INFO] [1797462531.631691361] [flight_test]: Requesting flight mode 9
+[INFO] [1797462531.717413042] [flight_test]: LAND mode enabled
+[INFO] [1797462543.639531167] [flight_test]: Landing completed
+[INFO] [1797462543.692224565] [flight_test]: Final Gazebo altitude: 0.19 m
+[INFO] [1797462543.745224063] [flight_test]: Flight test completed successfully
